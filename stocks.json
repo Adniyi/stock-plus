@@ -1,0 +1,57 @@
+{
+  "owned": [
+    {
+      "ticker": "AAPL",
+      "shares": 10,
+      "purchase_price": 175.0,
+      "date_bought": "2025-01-15"
+    },
+    {
+      "ticker": "TSLA",
+      "shares": 5,
+      "purchase_price": 220.0,
+      "date_bought": "2025-03-10"
+    },
+    {
+      "ticker": "AAPL",
+      "shares": 10,
+      "purchase_price": 175.0,
+      "date_bought": "2025-01-15"
+    },
+    {
+      "ticker": "MZN",
+      "shares": 10,
+      "purchase_price": 216.95,
+      "date_bought": "2025-01-15"
+    },
+    {
+      "ticker": "TSLA",
+      "shares": 5,
+      "purchase_price": 220.0,
+      "date_bought": "2025-03-10"
+    },
+    {
+      "ticker": "Dangote Sugar",
+      "shares": 80,
+      "purchase_price": 61.92,
+      "date_bought": "2025-10-14"
+    }
+  ],
+  "watchlist": [
+    {
+      "ticker": "NVDA",
+      "reason": "AI growth potential",
+      "target_buy_price": 800
+    },
+    {
+      "ticker": "AMD",
+      "reason": "Undervalued vs NVDA",
+      "target_buy_price": 150
+    },
+    {
+      "ticker": "META",
+      "reason": "Buyback rumors",
+      "target_buy_price": 150
+    }
+  ]
+}

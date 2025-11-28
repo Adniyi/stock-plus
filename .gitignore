@@ -1,0 +1,7 @@
+.venv
+portfolio.json
+main.py
+.env
+output/
+testing_data.py
+utils/__pycache__
