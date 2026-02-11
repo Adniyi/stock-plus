@@ -61,3 +61,7 @@ send_weekly_report(
     to_email=os.getenv("TO_EMAIL"),
     from_email=os.getenv("FROM_EMAIL")
 )
+
+# Write to Output file
+with open("output/weekly_report.txt", "w", encoding="utf-8") as f:
+    f.write(owned_text + "\n\n" + watchlist_text)
